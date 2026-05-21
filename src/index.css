@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+/* Konfigurasi Tema Premium ala Tailwind v4 */
+@theme {
+  --color-darkBg: #07070d;
+  --color-darkCard: #101018;
+  --color-accentOrange: #ff8c00;
+  --color-accentPurple: #8b5cf6;
+  
+  --shadow-neon-orange: 0 0 20px rgba(255, 140, 0, 0.15), 0 0 40px rgba(255, 140, 0, 0.05);
+  --shadow-neon-purple: 0 0 20px rgba(139, 92, 246, 0.15), 0 0 40px rgba(139, 92, 246, 0.05);
+  --shadow-glass: inset 0 1px 1px rgba(255, 255, 255, 0.05);
+}
+
+/* Base Style Aplikasi */
+body {
+  background-color: #07070d;
+  color: #ffffff;
+  font-family: 'Inter', sans-serif;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+/* Animasi tambahan untuk mobile menu */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.3s ease-out forwards;
+}
